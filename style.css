@@ -1,0 +1,11 @@
+#card-preview {
+    width: 200px;
+    height: 200px;
+    background-color: lightgray;
+    margin-top: 10px;
+
+}
+
+.pontilhado {
+    border-style: dashed;
+}
